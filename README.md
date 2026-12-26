@@ -1,0 +1,3 @@
+# Raphael Marinho Teixeira
+
+Site estático sem instalação. Edite os HTML e site.css na raiz. Revise links, privacidade e visual em tela estreita antes do commit. Publique em Settings → Pages → Deploy from a branch → main → /(root) → Save. Ao mudar a URL, atualize os canônicos, a base do 404, robots.txt e sitemap.xml. O robots.txt de um projeto não controla a raiz do domínio. Envie sitemap.xml diretamente ao Search Console. Mantenha arquivos de verificação ativos. Nunca inclua documentos ou credenciais.
